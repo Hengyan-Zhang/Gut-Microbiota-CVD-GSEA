@@ -1,0 +1,10 @@
+fingerprint_id	taxon_1	taxon_2	rank_1	rank_2	n_genes	identical_members	cross_rank_nested_duplicate
+1	class.Actinobacteria.id.419	phylum.Actinobacteria.id.400	class	phylum	28	TRUE	TRUE
+2	family.Bifidobacteriaceae.id.433	genus.Bifidobacterium.id.436	family	genus	42	TRUE	TRUE
+2	family.Bifidobacteriaceae.id.433	order.Bifidobacteriales.id.432	family	order	42	TRUE	TRUE
+2	genus.Bifidobacterium.id.436	order.Bifidobacteriales.id.432	genus	order	42	TRUE	TRUE
+4	family.Peptostreptococcaceae.id.2042	genus.Romboutsia.id.11347	family	genus	14	TRUE	TRUE
+5	family.Streptococcaceae.id.1850	genus.Streptococcus.id.1853	family	genus	18	TRUE	TRUE
+6	family.unknownfamily.id.1000001214	genus.unknowngenus.id.1000001215	family	genus	23	TRUE	TRUE
+6	family.unknownfamily.id.1000001214	order.Gastranaerophilales.id.1591	family	order	23	TRUE	TRUE
+6	genus.unknowngenus.id.1000001215	order.Gastranaerophilales.id.1591	genus	order	23	TRUE	TRUE

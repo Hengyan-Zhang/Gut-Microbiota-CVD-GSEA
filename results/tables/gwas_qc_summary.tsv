@@ -1,0 +1,10 @@
+trait_id	format	ancestry	n_snps_raw	n_snps_after_coord	n_snps_final	n_removed_total	n_legacy_z_inf	max_z_robust	pct_hm_vs_orig_pos_diff	vcf_contig1_header_present	vcf_contig1_length	vcf_build_grch37
+stroke	opengwas_vcf	European	8194682	8194680	8194650	32	0	7.5045045045045		TRUE	249250621	TRUE
+ischemic_stroke	opengwas_vcf	European	8279268	8279266	8279235	33	0	7.77685950413223		TRUE	249250621	TRUE
+small_vessel_stroke	opengwas_vcf	European	6135831	6135830	6135822	9	0	5.96019900497513		TRUE	249250621	TRUE
+cardioembolic_stroke	opengwas_vcf	European	8254059	8254057	8254026	33	0	13.4774774774775		TRUE	249250621	TRUE
+heart_failure	opengwas_vcf	European	7766760	7766760	7766759	1	0	9.13861386138614		TRUE	249250621	TRUE
+chronic_ihd	opengwas_vcf	European	10877936	10877936	10877936	0	0	15.0274753785324		TRUE	249250621	TRUE
+coronary_heart_disease	opengwas_vcf	Mixed	8479693	8479692	8479692	1	0	21.0499907485007		TRUE	249250621	TRUE
+essential_hypertension	opengwas_vcf	European	8361394	8361394	8354540	6854	0	13.0174002158673		TRUE	249250621	TRUE
+large_artery_stroke	opengwas_vcf	European	7975887	7975885	7975856	31	0	7.86134453781513		TRUE	249250621	TRUE

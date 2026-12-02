@@ -1,0 +1,84 @@
+# ==============================================================================
+# Statistical & Pipeline Parameters
+# ==============================================================================
+
+project:
+  seed: 20230502               # Thesis submission date (2023-05-02)
+  n_workers: 4                 # Parallel workers for future.apply
+  autosomes_only: true         # Restrict primary analysis to chr 1-22
+
+modes:
+  smoke:
+    n_perm: 1000
+    include_sensitivity_traits: false
+    data_root: "data/synthetic_smoke"
+    processed_dir: "data/synthetic_smoke/processed"
+    output_dir: "results/smoke"
+  full:
+    n_perm: 10000
+    include_sensitivity_traits: true
+    data_root: "data/raw"
+    processed_dir: "data/processed"
+    output_dir: "results"
+
+gwas_qc:
+  min_se: 1.0e-8
+  max_p: 1.0
+  min_p_floor: 1.0e-300        # Guard against exact 0 p-values in legacy formula
+  exclude_mhc_sensitivity:
+    enabled: true
+    chr: 6
+    start: 25000000            # GRCh37 extended MHC region
+    end: 34000000
+
+gene_set_construction:
+  mibiogen_p_primary: 5.0e-8   # Actual threshold used in 2023 lab notes
+  mibiogen_p_sensitivity: 1.0e-5
+  min_gene_set_size: 3         # Minimum unique mapped genes per taxon
+  max_gene_set_size: 500
+  windows_bp:
+    trackA_baseline: 500000    # ±500 kb (original thesis)
+    trackB_primary: 500000     # ±500 kb deduplicated
+    trackB_tight: 50000        # ±50 kb sensitivity (reduces positional clustering)
+    trackB_strict: 10000       # ±10 kb sensitivity
+
+gsea:
+  weight_p: 1.0                # Weighted Kolmogorov-Smirnov exponent (Subramanian 2005)
+  tracks:
+    trackA_legacy:
+      gene_score_method: "max_z"
+      deduplicate_sets: false  # Diagnostic check to quantify legacy NES inflation
+      perm_type: "gene_label"
+    trackB_dedup_circular:
+      gene_score_method: "simes_z"      # Adjusts for SNP count per gene
+      deduplicate_sets: true
+      perm_type: "circular"             # Preserves LD & physical gene clustering
+    trackB_maxz_circular:
+      gene_score_method: "max_z"
+      deduplicate_sets: true
+      perm_type: "circular"
+    trackB_length_resid:
+      gene_score_method: "max_z_resid"  # Regresses out log(n_snps) & log(gene_length)
+      deduplicate_sets: true
+      perm_type: "circular"
+
+type1_error:
+  alpha: 0.05
+  fdr_threshold: 0.05
+  fdr_suggestive: 0.25         # Classic GSEA exploratory threshold (Subramanian 2005)
+  bh_method: "BH"
+  bonferroni_method: "bonferroni"
+
+functional_enrichment:
+  organism_db: "org.Hs.eg.db"
+  kegg_organism: "hsa"
+  go_ontologies:
+    - "BP"
+    - "CC"
+    - "MF"
+  pvalue_cutoff: 0.05
+  qvalue_cutoff: 0.05
+  min_gs_size: 3               # Matches original Gene Count > 2
+  locus_collapse_window_bp: 500000  # Keep 1 representative gene per LD locus
+  focus_taxa:
+    - "genus.Erysipelatoclostridium.id.11381"

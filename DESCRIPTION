@@ -1,0 +1,32 @@
+Package: gutmicrobiotacvdgsea
+Type: Project
+Title: Gut Microbiota Cardiovascular Disease GSEA Pipeline
+Version: 0.1.0
+Authors@R: person("Felix", "MacFile", role = c("aut", "cre"))
+Description: Reproducible dual-track GWAS gene-set enrichment analysis for gut
+    microbiota taxa and cardiovascular or cerebrovascular disease traits.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.2)
+Imports:
+    AnnotationDbi,
+    BiocManager,
+    clusterProfiler,
+    curl,
+    data.table,
+    enrichplot,
+    GenomicRanges,
+    ggplot2,
+    httr,
+    IRanges,
+    jsonlite,
+    org.Hs.eg.db,
+    renv,
+    S4Vectors,
+    Seqinfo,
+    yaml
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+biocViews:

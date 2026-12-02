@@ -1,0 +1,30 @@
+
+Warning messages:
+1: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (0.22% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+2: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (2.52% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+3: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (4.21% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+4: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (2.41% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+5: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (6.2% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+6: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (0.33% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+7: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (4.74% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+8: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (4.05% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+9: In preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam,  :
+  There are ties in the preranked stats (0.26% of the list).
+The order of those tied genes will be arbitrary, which may produce unexpected results.
+[2026-12-02 23:09:08] [INFO] Benchmark complete: trap NES ratio A/B = NA; Track B trap p = NA.

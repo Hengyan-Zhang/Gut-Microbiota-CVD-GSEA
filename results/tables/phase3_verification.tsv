@@ -1,0 +1,13 @@
+metric	value
+planted_signal_taxon	
+planted_signal_fdr_bh_studywide	
+planted_signal_p_emp	
+planted_signal_rank	
+trap_taxon	
+trap_nes_trackA	
+trap_nes_trackB	
+trap_nes_inflation_ratio_A_over_B	
+trap_trackB_p_emp	
+trap_trackB_controlled	FALSE
+n_trackA_significant	0
+n_trackB_significant	0

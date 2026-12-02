@@ -1,0 +1,11 @@
+microbe_clean,traits_cn,genes_thesis
+family.Peptostreptococcaceae.id.2042,慢性缺血性心脏病,C1QL3;CUBN;ST8SIA6;TRDMT1;VIM
+genus.Allisonella.id.2174,小血管中风;缺血性中风;慢性缺血性心脏病,PCSK5;GCNT1;PRUNE2
+genus.Oxalobacter.id.2978,小血管中风;心源性中风,NTRK2
+family.Oxalobacteraceae.id.2966,小血管中风;心源性中风;缺血性中风;心力衰竭;冠心病,GHSR;PLD1;TNFSF10;FNDC3B;NCEH1;TMEM212
+order.Gastranaerophilales.id.1591,小血管中风;心源性中风;缺血性中风;心力衰竭;慢性缺血性心脏病;冠心病,WNT7A;C3ORF20;SLC6A6;TMEM43
+genus.RuminococcaceaeUCG009.id.11366,小血管中风;中风;心源性中风;冠心病,MIA2;PNN;SEC23A;TRAPPC6B
+genus.Peptococcus.id.2037,心源性中风;冠心病,TBC1D5
+genus.Erysipelatoclostridium.id.11381,中风;缺血性中风;慢性缺血性心脏病;冠心病,GLP2R;MYH1;MYH2;MYH3;MYH8;MYH13;MYH4;DHRS7C;GAS7;RCVRN;SCO1;TMEM220
+genus.CandidatusSoleaferrea.id.11350,中风;小血管中风;缺血性中风;慢性缺血性心脏病;冠心病,SULT2A1;SLC8A2;C5AR1;NAPA;BSPH1;C5AR2;CRX;DHX34;INAFM1;KPTN;MEIS3;TMEM160
+genus.Eubacteriumcoprostanoligenesgroup.id.11375,中风;小血管中风;缺血性中风;心源性中风;冠心病,AQP1;CRHR2;ADCYAP1R1;GHRHR;GARS1;INMT;INMT-MINDY4

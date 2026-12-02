@@ -1,0 +1,10 @@
+trait_id	trait_label	role	format	processed_file	n_snps
+stroke	Any Stroke	primary	opengwas_vcf	data/processed/gwas_stroke.rds	8194650
+ischemic_stroke	Ischemic Stroke	primary	opengwas_vcf	data/processed/gwas_ischemic_stroke.rds	8279235
+small_vessel_stroke	Ischemic Stroke (Small Vessel)	primary	opengwas_vcf	data/processed/gwas_small_vessel_stroke.rds	6135822
+cardioembolic_stroke	Ischemic Stroke (Cardioembolic)	primary	opengwas_vcf	data/processed/gwas_cardioembolic_stroke.rds	8254026
+heart_failure	Heart Failure	primary	opengwas_vcf	data/processed/gwas_heart_failure.rds	7766759
+chronic_ihd	Chronic Ischemic Heart Disease (ICD10 I25)	primary	opengwas_vcf	data/processed/gwas_chronic_ihd.rds	10877936
+coronary_heart_disease	Coronary Heart Disease	primary	opengwas_vcf	data/processed/gwas_coronary_heart_disease.rds	8479692
+essential_hypertension	Essential (Primary) Hypertension (ICD10 I10)	sensitivity	opengwas_vcf	data/processed/gwas_essential_hypertension.rds	8354540
+large_artery_stroke	Ischemic Stroke (Large Artery Atherosclerosis)	sensitivity	opengwas_vcf	data/processed/gwas_large_artery_stroke.rds	7975856

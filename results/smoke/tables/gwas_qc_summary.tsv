@@ -1,0 +1,2 @@
+trait_id	format	ancestry	n_snps_raw	n_snps_after_coord	n_snps_final	n_removed_total	n_legacy_z_inf	max_z_robust	pct_hm_vs_orig_pos_diff	vcf_contig1_header_present	vcf_contig1_length	vcf_build_grch37
+synthetic_cvd	synthetic_tsv	Synthetic	10000	10000	10000	0	0	6.21718202954584				

@@ -1,0 +1,12 @@
+id	category	local_path	status	size_bytes	size_human	official_url	action	message
+gencode_v34lift37	reference_annotation	data/raw/annotation/gencode.v34lift37.annotation.gtf.gz	present	56271631	53.7 MB	https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_34/GRCh37_mapping/gencode.v34lift37.annotation.gtf.gz	skipped_existing	Existing non-empty file retained.
+stroke	opengwas_vcf	data/raw/gwas/ebi-a-GCST006906.vcf.gz	present	216296571	206.3 MB	https://opengwas.io/datasets/ebi-a-GCST006906	skipped_existing	Existing non-empty file retained.
+ischemic_stroke	opengwas_vcf	data/raw/gwas/ebi-a-GCST006908.vcf.gz	present	218625774	208.5 MB	https://opengwas.io/datasets/ebi-a-GCST006908	skipped_existing	Existing non-empty file retained.
+small_vessel_stroke	opengwas_vcf	data/raw/gwas/ebi-a-GCST005841.vcf.gz	present	162104075	154.6 MB	https://opengwas.io/datasets/ebi-a-GCST005841	skipped_existing	Existing non-empty file retained.
+cardioembolic_stroke	opengwas_vcf	data/raw/gwas/ebi-a-GCST006910.vcf.gz	present	220162458	210.0 MB	https://opengwas.io/datasets/ebi-a-GCST006910	skipped_existing	Existing non-empty file retained.
+heart_failure	opengwas_vcf	data/raw/gwas/ebi-a-GCST009541.vcf.gz	present	158695862	151.3 MB	https://opengwas.io/datasets/ebi-a-GCST009541	skipped_existing	Existing non-empty file retained.
+chronic_ihd	opengwas_vcf	data/raw/gwas/ukb-a-534.vcf.gz	present	376590821	359.1 MB	https://opengwas.io/datasets/ukb-a-534	skipped_existing	Existing non-empty file retained.
+coronary_heart_disease	opengwas_vcf	data/raw/gwas/ieu-a-7.vcf.gz	present	277566935	264.7 MB	https://opengwas.io/datasets/ieu-a-7	skipped_existing	Existing non-empty file retained.
+essential_hypertension	opengwas_vcf	data/raw/gwas/ukb-b-12493.vcf.gz	present	255525361	243.7 MB	https://opengwas.io/datasets/ukb-b-12493	skipped_existing	Existing non-empty file retained.
+large_artery_stroke	opengwas_vcf	data/raw/gwas/ebi-a-GCST005840.vcf.gz	present	214210976	204.3 MB	https://opengwas.io/datasets/ebi-a-GCST005840	skipped_existing	Existing non-empty file retained.
+mibiogen_2021	microbiota_gwas	data/raw/mibiogen	missing	0	0.0 B	https://mibiogen.gcc.rug.nl/	manual_required	Full MiBioGen summary statistics archive must be downloaded from the portal and extracted here.

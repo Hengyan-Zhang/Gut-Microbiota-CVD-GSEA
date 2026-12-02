@@ -1,0 +1,3 @@
+trait_id	track_scope	gene_score_method	n_microbiota_taxa	n_microbiota_genes	n_covered_genes	coverage_fraction	missing_genes
+synthetic_cvd	Track A	max_z	10	199	199	1	
+synthetic_cvd	Track B	simes_z	10	199	199	1	

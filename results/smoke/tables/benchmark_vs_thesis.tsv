@@ -1,0 +1,21 @@
+trait_id	microbe	thesis_nes	thesis_p	thesis_disease_cn	trackA_NES	trackA_p_emp	trackA_fdr_bh	trackA_fdr_perm	trackB_NES	trackB_p_emp	trackB_fdr_bh	trackB_fdr_perm	benchmark_type	recovered_trackA_nominal	recovered_trackB_studywide	recovered_trackB_permutation	thesis_genes	trackB_genes	n_thesis_genes	n_trackB_genes	n_overlap	gene_jaccard	mode
+synthetic_cvd	synthetic_signal								3.25429517127434	0.000999000999000999	0.00999000999000999	0	thesis_table2_gsea	FALSE	TRUE	TRUE							smoke
+synthetic_cvd	synthetic_null_02								0.992326746237202	0.508491508491509	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_01								0.738131180625557	0.848151848151848	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_08								0.724691144619549	0.886113886113886	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_07								0.607116008886663	0.938061938061938	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_06								0.507733992239809	0.953046953046953	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_duplicate_trap								0.4822843032701	0.98001998001998	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_05								0.387176311531846	0.992007992007992	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_04								0.338681285450494	0.997002997002997	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+synthetic_cvd	synthetic_null_03								0.224738531918697	1	1	0.9995	thesis_table2_gsea	FALSE	FALSE	FALSE							smoke
+	family.Peptostreptococcaceae.id.2042												thesis_table3_gene_membership				C1QL3;CUBN;ST8SIA6;TRDMT1;VIM		5	0	0	0	smoke
+	genus.Allisonella.id.2174												thesis_table3_gene_membership				PCSK5;GCNT1;PRUNE2		3	0	0	0	smoke
+	genus.Oxalobacter.id.2978												thesis_table3_gene_membership				NTRK2		1	0	0	0	smoke
+	family.Oxalobacteraceae.id.2966												thesis_table3_gene_membership				GHSR;PLD1;TNFSF10;FNDC3B;NCEH1;TMEM212		6	0	0	0	smoke
+	order.Gastranaerophilales.id.1591												thesis_table3_gene_membership				WNT7A;C3ORF20;SLC6A6;TMEM43		4	0	0	0	smoke
+	genus.RuminococcaceaeUCG009.id.11366												thesis_table3_gene_membership				MIA2;PNN;SEC23A;TRAPPC6B		4	0	0	0	smoke
+	genus.Peptococcus.id.2037												thesis_table3_gene_membership				TBC1D5		1	0	0	0	smoke
+	genus.Erysipelatoclostridium.id.11381												thesis_table3_gene_membership				GLP2R;MYH1;MYH2;MYH3;MYH8;MYH13;MYH4;DHRS7C;GAS7;RCVRN;SCO1;TMEM220		12	0	0	0	smoke
+	genus.CandidatusSoleaferrea.id.11350												thesis_table3_gene_membership				SULT2A1;SLC8A2;C5AR1;NAPA;BSPH1;C5AR2;CRX;DHX34;INAFM1;KPTN;MEIS3;TMEM160		12	0	0	0	smoke
+	genus.Eubacteriumcoprostanoligenesgroup.id.11375												thesis_table3_gene_membership				AQP1;CRHR2;ADCYAP1R1;GHRHR;GARS1;INMT;INMT-MINDY4		7	0	0	0	smoke

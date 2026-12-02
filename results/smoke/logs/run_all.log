@@ -1,0 +1,43 @@
+[2026-12-02 22:42:28] [INFO] Starting pipeline mode=smoke
+[2026-12-02 22:42:28] [INFO] BEGIN scripts/00_download_data.R
+[2026-12-02 22:42:29] [INFO] Synthetic fixture ready: 10,000 disease SNPs, 500 genes, 10 taxa; seed = 20230502
+[2026-12-02 22:42:29] [INFO] END scripts/00_download_data.R (0.16 s)
+[2026-12-02 22:42:29] [INFO] BEGIN scripts/01_qc_and_harmonize_gwas.R
+[2026-12-02 22:42:29] [INFO] QC stage processing 1 trait(s).
+[2026-12-02 22:42:29] [INFO] Reading and QC-filtering trait: synthetic_cvd
+[2026-12-02 22:42:29] [INFO] QC complete: 10000 analyzable SNP rows across 1 trait(s).
+[2026-12-02 22:42:29] [INFO] END scripts/01_qc_and_harmonize_gwas.R (0.46 s)
+[2026-12-02 22:42:29] [INFO] BEGIN scripts/02_build_microbiota_sets.R
+[2026-12-02 22:42:30] [INFO] Mapping MiBioGen SNPs with Track A ±500 kb (500000 bp).
+[2026-12-02 22:42:30] [INFO] Mapping MiBioGen SNPs with Track B ±500 kb (500000 bp).
+[2026-12-02 22:42:30] [INFO] Mapping MiBioGen SNPs with Track B ±50 kb (50000 bp).
+[2026-12-02 22:42:30] [INFO] Mapping MiBioGen SNPs with Track B ±10 kb (10000 bp).
+[2026-12-02 22:42:30] [INFO] Gene sets complete: Track A taxa = 10, Track B taxa = 10, nested duplicates = 0, nested-dedup sensitivity taxa = 10.
+[2026-12-02 22:42:30] [INFO] END scripts/02_build_microbiota_sets.R (0.87 s)
+[2026-12-02 22:42:30] [INFO] BEGIN scripts/03_run_microbiota_gsea.R
+[2026-12-02 22:42:30] [INFO] Aggregating trait 1/1: synthetic_cvd
+[2026-12-02 22:42:30] [INFO] Loaded 10000 SNP rows for synthetic_cvd; mapping to gene bodies once, then releasing SNP memory.
+[2026-12-02 22:42:30] [INFO]   gene aggregation: scope=all_biotypes, method=max_z
+[2026-12-02 22:42:30] [INFO]   gene aggregation: scope=protein_coding, method=simes_z
+[2026-12-02 22:42:30] [INFO]   gene aggregation: scope=protein_coding, method=max_z
+[2026-12-02 22:42:31] [INFO]   gene aggregation: scope=protein_coding, method=max_z_resid
+[2026-12-02 22:42:31] [INFO] Released SNP-level memory for synthetic_cvd; retained only gene-level tables.
+[2026-12-02 22:42:31] [INFO] Gene coverage audit written for 1 trait(s) and 2 track scope(s).
+[2026-12-02 22:42:31] [INFO] Running GSEA track trackA_legacy with 1 gene-level payload(s), 4 worker slot(s), permutations = 1000.
+[2026-12-02 22:42:31] [INFO] Running GSEA track trackB_dedup_circular with 1 gene-level payload(s), 4 worker slot(s), permutations = 1000.
+[2026-12-02 22:42:31] [INFO] Running GSEA track trackB_maxz_circular with 1 gene-level payload(s), 4 worker slot(s), permutations = 1000.
+[2026-12-02 22:42:32] [INFO] Running GSEA track trackB_length_resid with 1 gene-level payload(s), 4 worker slot(s), permutations = 1000.
+[2026-12-02 22:42:32] [INFO] GSEA complete for 4 tracks.
+[2026-12-02 22:42:32] [INFO] END scripts/03_run_microbiota_gsea.R (1.77 s)
+[2026-12-02 22:42:32] [INFO] BEGIN scripts/04_type1_error_control.R
+[2026-12-02 22:42:32] [INFO] Multiple-testing control complete: 40 trait x taxon x track tests.
+[2026-12-02 22:42:32] [INFO] END scripts/04_type1_error_control.R (0.30 s)
+[2026-12-02 22:42:32] [INFO] BEGIN scripts/05_run_go_kegg_enrichment.R
+[2026-12-02 22:42:32] [INFO] ORA input: 1 study-wide significant taxon set(s) from trackB_dedup_circular; focus taxa = .
+[2026-12-02 22:42:33] [INFO] ORA complete: 3 result rows; 0 KEGG retrieval warning(s).
+[2026-12-02 22:42:33] [INFO] END scripts/05_run_go_kegg_enrichment.R (1.41 s)
+[2026-12-02 22:42:33] [INFO] BEGIN scripts/06_benchmark_vs_thesis.R
+[2026-12-02 22:42:40] [INFO] Benchmark complete: trap NES ratio A/B = 3.678; Track B trap p = 0.98.
+[2026-12-02 22:42:40] [INFO] END scripts/06_benchmark_vs_thesis.R (6.16 s)
+[2026-12-02 22:42:40] [INFO] PHASE 3 GATE PASS: planted FDR = 0.00999001, planted rank = 1, trap NES A/B = 3.678, Track B trap p = 0.98002.
+[2026-12-02 22:42:40] [INFO] Pipeline complete. Log: results/smoke/logs/run_all.log

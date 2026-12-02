@@ -1,0 +1,27 @@
+# R & IDE artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+.renv/cache/
+.renv/sandbox/
+
+# Large raw & processed genomic data
+data/raw/
+data/processed/
+*.vcf
+*.vcf.gz
+*.gtf
+*.gtf.gz
+*.h.tsv
+*.rds
+*.RData
+
+# Keep lightweight reference & smoke test fixtures
+!data/legacy_reference/**
+!data/synthetic_smoke/**
+!results/tables/**
+!results/figures/**
+
+# macOS metadata
+.DS_Store

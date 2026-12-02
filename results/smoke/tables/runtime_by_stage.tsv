@@ -1,0 +1,8 @@
+stage	elapsed_seconds
+00_download_data.R	0.156
+01_qc_and_harmonize_gwas.R	0.456
+02_build_microbiota_sets.R	0.87
+03_run_microbiota_gsea.R	1.768
+04_type1_error_control.R	0.297
+05_run_go_kegg_enrichment.R	1.408
+06_benchmark_vs_thesis.R	6.163

@@ -1,0 +1,2 @@
+trait_id	trait_label	role	format	processed_file	n_snps
+synthetic_cvd	Synthetic Cardiovascular Disease	primary	synthetic_tsv	data/synthetic_smoke/processed/gwas_synthetic_cvd.rds	10000

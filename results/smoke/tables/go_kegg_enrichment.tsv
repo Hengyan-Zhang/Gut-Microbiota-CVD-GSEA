@@ -1,0 +1,4 @@
+taxon	source	ontology	ID	Description	GeneRatio	BgRatio	pvalue	p.adjust	qvalue	geneID	Count	dedup_state
+all	GO	BP					0	0	0		0	full_gene_set
+all	GO	CC					0	0	0		0	full_gene_set
+all	GO	MF					0	0	0		0	full_gene_set

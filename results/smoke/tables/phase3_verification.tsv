@@ -1,0 +1,13 @@
+metric	value
+planted_signal_taxon	synthetic_signal
+planted_signal_fdr_bh_studywide	0.00999000999000999
+planted_signal_p_emp	0.000999000999000999
+planted_signal_rank	1
+trap_taxon	synthetic_duplicate_trap
+trap_nes_trackA	1.77405789219525
+trap_nes_trackB	0.4822843032701
+trap_nes_inflation_ratio_A_over_B	3.67844833465729
+trap_trackB_p_emp	0.98001998001998
+trap_trackB_controlled	TRUE
+n_trackA_significant	1
+n_trackB_significant	1

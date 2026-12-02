@@ -1,0 +1,11 @@
+key	value
+seed	20230502
+n_snps	10000
+n_genes	500
+n_chromosomes	3
+n_taxa	10
+signal_taxon	synthetic_signal
+trap_taxon	synthetic_duplicate_trap
+top_trap_gene	SYNGENE0337
+trap_top_gene_multiplicity	40
+truth_version	1

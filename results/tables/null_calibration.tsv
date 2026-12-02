@@ -1,0 +1,5 @@
+track_label	n_tests	lambda	nominal_hits	bh_within_hits	bh_studywide_hits	permutation_studywide_hits
+trackA_legacy	243	1.84435879747976	36	8	0	1
+trackB_dedup_circular	189	0.608324167302347	5	0	0	0
+trackB_maxz_circular	189	0.916566185160876	4	0	0	0
+trackB_length_resid	189	1.35333451945526	7	5	0	0

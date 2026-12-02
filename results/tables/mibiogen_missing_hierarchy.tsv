@@ -1,0 +1,6 @@
+taxonomic_level	expected_pattern	status
+phylum	*phylum*.summary.txt[.gz]	missing
+class	*class*.summary.txt[.gz]	missing
+order	*order*.summary.txt[.gz]	missing
+family	*family*.summary.txt[.gz]	missing
+genus	*genus*.summary.txt[.gz]	missing

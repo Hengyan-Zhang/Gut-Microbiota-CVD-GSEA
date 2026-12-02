@@ -1,0 +1,306 @@
+# ==============================================================================
+# Dataset Manifest for gut-microbiota-cvd-gsea
+# Genome build target across all analyses: GRCh37 / hg19
+# ==============================================================================
+
+reference_annotation:
+  id: "gencode_v34lift37"
+  source: "GENCODE"
+  build: "GRCh37"
+  url: "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_34/GRCh37_mapping/gencode.v34lift37.annotation.gtf.gz"
+  local_file: "data/raw/annotation/gencode.v34lift37.annotation.gtf.gz"
+  feature_type: "gene"
+  keep_biotypes_trackB:
+    - "protein_coding"
+
+microbiota_gwas:
+  id: "mibiogen_2021"
+  pmid: "33462485"
+  consortium: "MiBioGen"
+  build: "GRCh37"
+  url_portal: "https://mibiogen.gcc.rug.nl/"
+  local_dir: "data/raw/mibiogen"
+  file_pattern: "\\.summary\\.txt(\\.gz)?$"
+  expected_taxonomic_levels:
+    - "phylum"
+    - "class"
+    - "order"
+    - "family"
+    - "genus"
+  download_url: null
+  manual_url: "https://mibiogen.gcc.rug.nl/"
+  columns:
+    taxon: "bac"
+    chr: "chr"
+    pos: "bp"
+    rsid: "rsID"
+    ref_allele: "ref.allele"
+    eff_allele: "eff.allele"
+    beta: "beta"
+    se: "SE"
+    z: "Z.weightedSumZ"
+    p: "P.weightedSumZ"
+    n: "N"
+  legacy_reference_file: "data/legacy_reference/pathwaymapKEGG.txt"
+
+disease_gwas:
+  # --- 7 Core Traits (Included in 2023 Thesis Table 1) ---
+  - trait_id: "stroke"
+    trait_label: "Any Stroke"
+    role: "primary"
+    opengwas_id: "ebi-a-GCST006906"
+    gwas_catalog_id: "GCST006906"
+    pmid: "29531354"
+    consortium: "MEGASTROKE"
+    ancestry: "European"
+    n_case: 40585
+    n_control: 406111
+    n_snps_reported: 8211693
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ebi-a-GCST006906.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ebi-a-GCST006906"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "ischemic_stroke"
+    trait_label: "Ischemic Stroke"
+    role: "primary"
+    opengwas_id: "ebi-a-GCST006908"
+    gwas_catalog_id: "GCST006908"
+    pmid: "29531354"
+    consortium: "MEGASTROKE"
+    ancestry: "European"
+    n_case: 34217
+    n_control: 406111
+    n_snps_reported: 8296492
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ebi-a-GCST006908.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ebi-a-GCST006908"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "small_vessel_stroke"
+    trait_label: "Ischemic Stroke (Small Vessel)"
+    role: "primary"
+    opengwas_id: "ebi-a-GCST005841"
+    gwas_catalog_id: "GCST005841"
+    pmid: "29531354"
+    consortium: "MEGASTROKE"
+    ancestry: "European"
+    n_case: 5386
+    n_control: 192662 # OpenGWAS metadata = 192,662 (thesis Table 1 typo: 192,622)
+    n_snps_reported: 6150261
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ebi-a-GCST005841.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ebi-a-GCST005841"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "cardioembolic_stroke"
+    trait_label: "Ischemic Stroke (Cardioembolic)"
+    role: "primary"
+    opengwas_id: "ebi-a-GCST006910"
+    gwas_catalog_id: "GCST006910"
+    pmid: "29531354"
+    consortium: "MEGASTROKE"
+    ancestry: "European"
+    n_case: 7193
+    n_control: 406111
+    n_snps_reported: 8271294
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ebi-a-GCST006910.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ebi-a-GCST006910"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "heart_failure"
+    trait_label: "Heart Failure"
+    role: "primary"
+    opengwas_id: "ebi-a-GCST009541"
+    gwas_catalog_id: "GCST009541"
+    pmid: "31919418"
+    consortium: "HERMES"
+    ancestry: "European"
+    n_case: 47309
+    n_control: 930014
+    n_snps_reported: 7773021
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ebi-a-GCST009541.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ebi-a-GCST009541"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "chronic_ihd"
+    trait_label: "Chronic Ischemic Heart Disease (ICD10 I25)"
+    role: "primary"
+    opengwas_id: "ukb-a-534"
+    gwas_catalog_id: null
+    pmid: null
+    consortium: "UK Biobank (Neale Lab)"
+    ancestry: "European"
+    n_case: 8755
+    n_control: 328444
+    n_snps_reported: 10894596
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ukb-a-534.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ukb-a-534"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "coronary_heart_disease"
+    trait_label: "Coronary Heart Disease"
+    role: "primary"
+    opengwas_id: "ieu-a-7"
+    gwas_catalog_id: null
+    pmid: "26343387"
+    consortium: "CARDIoGRAMplusC4D"
+    ancestry: "Mixed" # Corrected from original thesis Table 1 ("European")
+    n_case: 60801
+    n_control: 123504
+    n_snps_reported: 9455779
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ieu-a-7.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ieu-a-7"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  # --- 2 Sensitivity Traits (Documented in Lab Notes, Excluded in Final Thesis) ---
+  - trait_id: "essential_hypertension"
+    trait_label: "Essential (Primary) Hypertension (ICD10 I10)"
+    role: "sensitivity"
+    opengwas_id: "ukb-b-12493"
+    gwas_catalog_id: null
+    pmid: null
+    consortium: "MRC-IEU (UK Biobank)"
+    ancestry: "European"
+    n_case: 54358
+    n_control: 408652
+    n_snps_reported: 9851867
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ukb-b-12493.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ukb-b-12493"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+  - trait_id: "large_artery_stroke"
+    trait_label: "Ischemic Stroke (Large Artery Atherosclerosis)"
+    role: "sensitivity"
+    opengwas_id: "ebi-a-GCST005840"
+    gwas_catalog_id: "GCST005840"
+    pmid: "29531354"
+    consortium: "MEGASTROKE"
+    ancestry: "European"
+    n_case: 4373
+    n_control: 406111
+    n_snps_reported: 7992739
+    format: "opengwas_vcf"
+    local_file: "data/raw/gwas/ebi-a-GCST005840.vcf.gz"
+    download_url: null
+    download_portal: "https://opengwas.io/datasets/ebi-a-GCST005840"
+    build_original_cols: "GRCh37"
+    vcf_format_fields:
+      beta: "ES"
+      se: "SE"
+      neg_log10_p: "LP"
+      af: "AF"
+      sample_size: "SS"
+      rsid: "ID"
+
+# ==============================================================================
+# Reproducible synthetic fixture used by the Phase 3 smoke gate
+# ==============================================================================
+synthetic_smoke:
+  data_root: "data/synthetic_smoke"
+  n_genes: 500
+  n_snps: 10000
+  snps_per_gene: 20
+  chromosomes:
+    - 1
+    - 2
+    - 3
+  gene_spacing_bp: 2000000
+  gene_length_bp: 50000
+  signal_gene_count: 50
+  signal_z_shift: 3.0
+  taxa:
+    signal: "synthetic_signal"
+    trap: "synthetic_duplicate_trap"
+    null_prefix: "synthetic_null"
+    n_null: 8
+    genes_per_taxon: 20
+  trap_top_gene_multiplicity: 40
+  files:
+    genes_gtf: "genes.synthetic.gtf"
+    mibiogen_summary: "mibiogen.synthetic.summary.txt"
+    disease_gwas: "disease.synthetic.tsv"
+    truth: "truth_metrics.tsv"
+  disease_trait:
+    trait_id: "synthetic_cvd"
+    trait_label: "Synthetic Cardiovascular Disease"
+    role: "primary"
+    ancestry: "Synthetic"
+    format: "synthetic_tsv"
+    local_file: "disease.synthetic.tsv"
+    columns:
+      rsid: "rsid"
+      chr: "chr"
+      pos: "pos"
+      beta: "beta"
+      se: "se"
+      p: "p"
